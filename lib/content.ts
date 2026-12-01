@@ -1,5 +1,5 @@
 // Phase 3: replace this content provider with Sanity queries; components keep the same data contract.
-export const program = { name: 'Companion Program', brand: 'Dspace', tallyFormId: 'WOG65R', email: 'dspace.sale@gmail.com', tagline: 'Không gian cho những ý tưởng mới.' };
+export const program = { name: 'D13', brand: 'Dspace', tallyFormId: 'WOG65R', email: 'dspace.sale@gmail.com', tagline: 'Không gian cho những ý tưởng mới.' };
 export const navigation = [{label:'Chương trình',href:'#about'},{label:'Đồng hành',href:'#offer'},{label:'Không gian',href:'#spaces'},{label:'Cách tham gia',href:'#process'}];
 export const venues = [
  {name:'Theater',number:'01',capacity:'Tối đa 60 khách',description:'Những lớp vòm mây và trần tre tạo nên một không gian ấm, tập trung. Phù hợp để bắt đầu những cuộc đối thoại, trình diễn và chia sẻ.',image:'theater',label:'Đối thoại · Trình diễn'},

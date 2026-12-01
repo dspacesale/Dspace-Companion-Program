@@ -1,4 +1,4 @@
-# Dspace Companion Program — frontend prototype
+# Dspace D13 — frontend prototype
 
 Phase 1: Vietnamese editorial homepage and `/apply`, built with Next.js App Router, TypeScript and Tailwind CSS. DSpace Sans is served locally. Program naming, venues and FAQs live in `lib/content.ts` so they can later be supplied by Sanity without redesigning the pages.
 
