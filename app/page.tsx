@@ -51,7 +51,49 @@ export default function Home(){return <><Header/><main id="main">
   </div>
 </section>
 <section id="spaces" className="section spaces"><div className="section-label">04 / THE SPACES</div><div className="section-heading"><h2>Three spaces.<br/>One starting point.</h2><p>Distinct structures, materials and character.<br/>Waiting for your interpretation.</p></div><div className="venue-grid">{venues.map(v=><article className="venue" key={v.name}><VenueImage id={v.image} alt={`${v.name} event space at Dspace`}/><div className="venue-title"><h3>{v.name}</h3><span>↗</span></div><div className="venue-meta"><span>{v.label}</span><span>{v.capacity}</span></div><p>{v.description}</p></article>)}</div></section>
-<section id="process" className="section process"><div className="section-label">05 / HOW IT WORKS</div><h2>From an idea<br/>to a shared experience.</h2><div className="steps">{[{t:'Share your idea',d:'Submit your concept, portfolio, intended audience experience and execution plan.'},{t:'Start a conversation',d:'Dspace reviews the idea’s originality, feasibility and suitability for the space.'},{t:'Agree on the plan',d:'Selected organisers work with Dspace to confirm the venue, schedule and scope of sponsorship.'},{t:'Bring it to life',d:'Produce, set up and run your event in line with the agreed plan.'}].map((s,i)=><article key={s.t}><span className="step-number">0{i+1}</span><h3>{s.t}</h3><p>{s.d}</p></article>)}</div></section>
+<section id="process" className="section process">
+  <div className="section-label">05 / HOW IT WORKS</div>
+  <h2>From an idea<br/>to a shared experience.</h2>
+  <div className="steps process-steps">
+    <article>
+      <span className="step-number">01</span>
+      <h3>Share your idea</h3>
+      <p>Apply through the <Link className="text-link" href="/apply">D13 form</Link> or email <a className="text-link" href={`mailto:${program.email}`}>{program.email}</a>.</p>
+      <ul className="process-list">
+        <li><strong>Project idea</strong> — what you want to create or share.</li>
+        <li><strong>Project team</strong> — introduction, contact and portfolio, if available.</li>
+        <li><strong>Audience &amp; scale</strong> — who it is for and expected attendance.</li>
+        <li><strong>Event plan</strong> — preferred and alternative dates, setup and teardown time.</li>
+        <li><strong>Support needed</strong> — venue, equipment, staffing or costs you need help with, plus your estimated budget.</li>
+      </ul>
+      <p className="process-note">Attach images, sketches or links to help illustrate your idea.</p>
+    </article>
+    <article>
+      <span className="step-number">02</span>
+      <h3>Review &amp; assessment</h3>
+      <p>Dspace screens and evaluates proposals for originality, audience experience, feasibility and alignment with the programme and venue.</p>
+      <p className="process-note"><strong>You will receive a response within 45 days of submission.</strong></p>
+    </article>
+    <article>
+      <span className="step-number">03</span>
+      <h3>Shape the collaboration</h3>
+      <p>Dspace contacts shortlisted applicants to discuss the collaboration and agree on the sponsorship package.</p>
+      <ul className="process-list">
+        <li>Confirm the venue and event schedule.</li>
+        <li>Agree on sponsored items, usage periods and any remaining costs.</li>
+        <li>Define responsibilities and the execution plan together.</li>
+      </ul>
+    </article>
+  </div>
+  <aside className="schedule-notes" aria-labelledby="schedule-title">
+    <h3 id="schedule-title">Planning &amp; schedule changes</h3>
+    <ul className="process-list">
+      <li><strong>Confirm at least 30 days before the event.</strong> Both parties agree on the event date and setup and teardown schedule in advance.</li>
+      <li><strong>Give at least 15 days’ notice of changes.</strong> Changes should be limited to force majeure or other unavoidable circumstances. If these arise at shorter notice, notify the other party as soon as possible.</li>
+      <li><strong>Work through changes together.</strong> Both parties are expected to be flexible and understanding. Dspace runs other activities in parallel, so confirmed dates cannot be guaranteed in every circumstance, and an alternative date remains subject to availability and mutual agreement.</li>
+    </ul>
+  </aside>
+</section>
 <section id="faq" className="section faq"><div><div className="section-label">06 / FAQ</div><h2>A few things<br/>you might want to know.</h2><p>Still have a question?<br/><a className="text-link" href={`mailto:${program.email}`}>Write to Dspace ↗</a></p></div><div className="faq-list">{faqs.map(f=><details key={f.q}><summary>{f.q}<span className="faq-icon" aria-hidden="true"/></summary><p>{f.a}</p></details>)}</div></section>
 <section className="final-cta"><p className="eyebrow">LET’S MAKE ROOM FOR SOMETHING NEW.</p><h2>The next idea<br/>could be <em>yours.</em></h2><Link className="button cream-button" href="/apply">Submit your project to Dspace <span>↗</span></Link><span className="cta-star" aria-hidden="true">✳︎</span></section>
 </main><Footer/></>}
