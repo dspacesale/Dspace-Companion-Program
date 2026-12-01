@@ -7,8 +7,8 @@ export const venues = [
  {name:'Sky Dome',number:'03',capacity:'Up to 60 guests',description:'More than 1,200 chair frames form a blue-toned dome. A calm, immersive setting for workshops, experimentation and making.',image:'dome',label:'Workshops · Experiments'}
 ];
 export const faqs = [
- {q:'What does Dspace sponsor?',a:'Dspace sponsors the approved event venue and the standard equipment included with the selected hall. The specific equipment list will be confirmed during project discussions.'},
- {q:'Are there any additional costs?',a:'Equipment, services or requirements outside the standard package may incur additional fees, subject to agreement. Include your requirements in the application so the scope can be agreed from the start.'},
+ {q:'What does Dspace sponsor?',a:'Dspace sponsors the approved hall and its existing amenities, such as lighting, air conditioning and in-house sound systems or TVs, where available. Suitable projects may also be considered for professional sound and lighting, additional furniture and event equipment, extended setup time or agreed venue-related fee waivers. Additional support is assessed individually and is not automatically included.'},
+ {q:'Are there any additional costs?',a:'Items outside the confirmed sponsorship scope may incur additional costs. Dspace and the organiser will agree on sponsored items, usage periods, any fee waivers and remaining costs before the event. Include your requirements in the application so the scope can be agreed from the start.'},
  {q:'Who handles production and event operations?',a:'Project organisers are responsible for creative content, production, staffing, setup and event operations. Dspace provides the venue and equipment within the agreed scope.'},
  {q:'Can I choose a venue?',a:'You can indicate your preferred venue in the application. The final choice depends on the project’s suitability and venue availability.'},
  {q:'How are projects selected?',a:'D13 prioritises original, creative and interactive ideas that offer memorable experiences. Feasibility and suitability for the space are also considered.'},

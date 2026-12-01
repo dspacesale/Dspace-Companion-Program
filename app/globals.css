@@ -31,3 +31,12 @@ p{ text-wrap:pretty; }
   word-spacing:normal;
   hyphens:auto;
 }
+
+/* Clear, scannable sponsorship scope. */
+.offer-details article>div{min-width:0;flex:1}
+.support-list{list-style:disc;padding-left:1.15em;margin:16px 0;display:grid;gap:12px;color:#ced8e7;font-size:16px;line-height:1.7;text-align:start;text-wrap:pretty}
+.support-list li{padding-left:4px}.support-list li::marker{color:var(--light)}
+.support-list strong{color:var(--paper);font-weight:600}
+.offer-details .support-note{font-size:14px;line-height:1.65;margin-top:18px;text-align:start;font-style:italic}
+.policy .support-list{margin-bottom:0;font-size:14px}
+@media(max-width:720px){.support-list{font-size:15px;gap:10px}.offer-details h3{font-size:23px}}
