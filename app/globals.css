@@ -18,3 +18,16 @@
 
 /* More comfortable English typography, without adding oversized section gaps. */
 body{letter-spacing:.005em;line-height:1.7}h1,h2,h3{line-height:1.2}p{word-spacing:.025em}.nav{gap:26px}.button{letter-spacing:.01em}.hero-asterisk{right:0}.hero-heading{padding-right:120px}.hero h1{font-size:clamp(40px,4.6vw,68px)}.venue-meta{flex-wrap:wrap}.about-copy{max-width:660px}.section h2,.apply-heading h1{overflow-wrap:normal}@media(max-width:1000px){.hero-heading{padding-right:90px}}@media(max-width:720px){.hero-heading{padding-right:0}.hero h1{font-size:clamp(32px,7.6vw,45px)}.nav{gap:6px}.button{gap:24px}}
+
+/* Editorial paragraph alignment and natural line endings. */
+h1,h2,h3{ text-wrap:balance; }
+p{ text-wrap:pretty; }
+.about-copy p,.who-heading>p,.audience-grid article>p,.who-note,
+.offer-details article p,.policy p,.venue>p,.steps p,.faq-list details>p,
+.apply-heading>p:last-child,.apply-layout aside>p,.form-placeholder>p{
+  text-align:justify;
+  text-align-last:start;
+  text-justify:inter-word;
+  word-spacing:normal;
+  hyphens:auto;
+}
