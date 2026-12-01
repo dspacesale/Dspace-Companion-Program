@@ -60,3 +60,6 @@ p{ text-wrap:pretty; }
 .faq-list summary{padding:10px 0;min-height:46px;line-height:1.4;gap:20px}
 .faq-list details>p{padding:0 28px 14px 0;line-height:1.5}
 @media(max-width:720px){.faq-list summary{padding:10px 0;min-height:46px}.faq-list details>p{padding-bottom:12px}}
+
+/* Vietnamese copy review: preserve compact rhythm and natural word boundaries. */
+html[lang="vi"] p,html[lang="vi"] li{hyphens:none}
