@@ -23,7 +23,7 @@ For non-technical editors, Phase 3 will provide a Sanity editing interface; in t
 
 ## Stable design review URL
 
-Use https://dspace-companion-review.vercel.app for user reviews. After each approved preview update, deploy with `vercel deploy --target preview --project dspace-companion-program`, verify the new deployment, then point the review alias at that deployment with `vercel alias set <deployment-url> dspace-companion-review.vercel.app --scope dspacesale`. Verify `/` and `/apply` on the stable URL. This alias points to a preview deployment; do not promote production without explicit approval.
+Use https://d13-project.vercel.app for user reviews. After each approved preview update, deploy with `vercel deploy --target preview --project dspace-companion-program`, verify the new deployment, then point the review alias at that deployment with `vercel alias set <deployment-url> d13-project.vercel.app --scope dspacesale`. Verify `/` and `/apply` on the stable URL. This alias points to a preview deployment; do not promote production without explicit approval.
 
 ## Tally demo preparation
 
