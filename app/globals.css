@@ -68,3 +68,6 @@ html[lang="vi"] p,html[lang="vi"] li{hyphens:none}
 .venue-meta{align-items:flex-start;flex-direction:column;gap:12px}
 .venue-event-types{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:14px;line-height:1.45}
 .venue-event-types li{text-wrap:pretty}.venue-capacity{font-size:13px}
+
+/* Group venue formats into two compact rows, with natural wrapping on narrow screens. */
+.venue-event-types{font-size:13px;gap:4px}.venue-event-types li{text-wrap:wrap}
