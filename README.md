@@ -28,3 +28,5 @@ Use https://d13-project.vercel.app for user reviews. After each approved preview
 ## Tally demo preparation
 
 The `/apply` page supports a Tally embed using `NEXT_PUBLIC_TALLY_FORM_ID` (public ID, not a credential). If it is unset, the current placeholder remains. `docs/tally-demo-form.md` provides the suggested demo questions. The configured public demo form is https://tally.so/r/WOG65R; its ID is in lib/content.ts and can be overridden with NEXT_PUBLIC_TALLY_FORM_ID. No test submission has been made. Configure this ID for Preview deployments; keep it out of Production until approval. Airtable is not connected yet.
+
+Keep the legacy review alias `dspace-companion-review.vercel.app` pointing to the same verified deployment as `d13-project.vercel.app` after every preview update, because existing reviewer links still use it. Verify the venue categories on both hosts.
