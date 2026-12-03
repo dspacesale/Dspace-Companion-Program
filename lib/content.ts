@@ -2,9 +2,9 @@
 export const program = { name: 'D13', brand: 'Dspace', tallyFormId: 'WOG65R', email: 'dspace.sale@gmail.com', tagline: 'Không gian cho những ý tưởng mới.' };
 export const navigation = [{label:'Chương trình',href:'#about'},{label:'Đồng hành',href:'#offer'},{label:'Không gian',href:'#spaces'},{label:'Cách tham gia',href:'#process'}];
 export const venues = [
- {name:'Theater',number:'01',capacity:'Tối đa 60 khách',description:'Những lớp vòm mây và trần tre tạo nên một không gian ấm, tập trung. Phù hợp để bắt đầu những cuộc đối thoại, trình diễn và chia sẻ.',image:'theater',label:'Đối thoại · Trình diễn'},
- {name:'The Ring',number:'02',capacity:'Tối đa 200 khách',description:'Mặt bằng rộng, linh hoạt với vòng sáng ở trung tâm. Một điểm khởi đầu mở cho triển lãm, trải nghiệm tương tác và những cuộc gặp gỡ.',image:'ring',label:'Triển lãm · Kết nối'},
- {name:'Sky Dome',number:'03',capacity:'Tối đa 60 khách',description:'Hơn 1.200 phôi ghế tạo thành một mái vòm xanh. Không gian tĩnh và có chiều sâu dành cho workshop, thử nghiệm và sáng tạo.',image:'dome',label:'Workshop · Thử nghiệm'}
+ {name:'Theater',number:'01',capacity:'Tối đa 60 khách',description:'Những lớp vòm mây và trần tre tạo nên một không gian ấm, tập trung. Phù hợp cho tọa đàm, hội họp, kết nối và các hoạt động trải nghiệm.',image:'theater',eventTypes:['Tọa đàm · Hội họp · Kết nối','Workshop · Trải nghiệm','Sự kiện thương hiệu · Triển lãm','Quay phim · Podcast']},
+ {name:'The Ring',number:'02',capacity:'Tối đa 200 khách',description:'Mặt bằng rộng, linh hoạt với vòng sáng ở trung tâm. Một điểm khởi đầu mở cho triển lãm, trải nghiệm tương tác và những cuộc gặp gỡ.',image:'ring',eventTypes:['Show · Trình diễn','Workshop · Trải nghiệm','Sự kiện thương hiệu · Triển lãm','Quay phim · Podcast']},
+ {name:'Sky Dome',number:'03',capacity:'Tối đa 60 khách',description:'Hơn 1.200 phôi ghế tạo thành một mái vòm xanh. Không gian tĩnh và có chiều sâu dành cho workshop, thử nghiệm và sáng tạo.',image:'dome',eventTypes:['Tọa đàm · Hội họp · Kết nối','Workshop · Trải nghiệm','Sự kiện thương hiệu · Triển lãm','Quay phim · Podcast']}
 ];
 export const faqs = [
  {q:'Dspace tài trợ những gì?',a:'Dspace tài trợ sảnh được duyệt cùng tiện ích, thiết bị sẵn có như chiếu sáng, điều hòa, âm thanh hoặc TV, tùy từng sảnh. Dự án phù hợp có thể được xem xét tài trợ thêm âm thanh, ánh sáng chuyên nghiệp, nội thất và thiết bị sự kiện, thời gian setup hoặc miễn các khoản phí liên quan. Hỗ trợ bổ sung được xét riêng, không tự động bao gồm.'},
