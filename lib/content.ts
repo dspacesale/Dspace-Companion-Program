@@ -2,7 +2,7 @@
 export const program = { name: 'D13', brand: 'Dspace', tallyFormId: 'WOG65R', email: 'dspace.sale@gmail.com', tagline: 'Không gian cho những ý tưởng mới.' };
 export const navigation = [{label:'Chương trình',href:'#about'},{label:'Đồng hành',href:'#offer'},{label:'Không gian',href:'#spaces'},{label:'Cách tham gia',href:'#process'}];
 export const venues = [
- {name:'Theater',number:'01',capacity:'Tối đa 60 khách',description:'Những lớp vòm mây và trần tre tạo nên một không gian ấm, tập trung. Phù hợp cho tọa đàm, hội họp, kết nối và các hoạt động trải nghiệm.',image:'theater',eventTypes:['Talks, Meetings & Networking','Workshops & Experiences','Brand Events & Exhibitions','Filming & Podcast']},
+ {name:'Theater',number:'01',capacity:'Tối đa 60 khách',description:'Những lớp vòm mây và trần tre tạo nên một không gian ấm, tập trung. Phù hợp cho tọa đàm, hội họp, kết nối và các hoạt động trải nghiệm.',image:'theater',eventTypes:['Talks, Training, Meeting, Podcast, Filming']},
  {name:'The Ring',number:'02',capacity:'Tối đa 200 khách',description:'Mặt bằng rộng, linh hoạt với vòng sáng ở trung tâm. Một điểm khởi đầu mở cho triển lãm, trải nghiệm tương tác và những cuộc gặp gỡ.',image:'ring',eventTypes:['Shows & Performances','Workshops & Experiences','Brand Events & Exhibitions','Filming & Podcast']},
  {name:'Sky Dome',number:'03',capacity:'Tối đa 60 khách',description:'Hơn 1.200 phôi ghế tạo thành một mái vòm xanh. Không gian tĩnh và có chiều sâu dành cho workshop, thử nghiệm và sáng tạo.',image:'dome',eventTypes:['Talks, Meetings & Networking','Workshops & Experiences','Brand Events & Exhibitions','Filming & Podcast']}
 ];
